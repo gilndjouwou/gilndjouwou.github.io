@@ -31,6 +31,14 @@ function getHomeEntries(slug: CategorySlug, entries: Awaited<ReturnType<typeof g
 ---
 
 <BaseLayout title={SITE_TITLE} headProps={{ image: '/og/index.png' }}>
+  <!-- TEMPORARY CONSTRUCTION BANNER: BEGIN -->
+  <aside class="construction-banner" aria-label="Website status">
+    <span aria-hidden="true">⚠️</span>
+    <strong>WEBSITE UNDER CONSTRUCTION</strong>
+    <span aria-hidden="true">⚠️</span>
+  </aside>
+  <!-- TEMPORARY CONSTRUCTION BANNER: END -->
+
   <Intro />
 
   <section aria-label="Categories">
@@ -212,6 +220,23 @@ function getHomeEntries(slug: CategorySlug, entries: Awaited<ReturnType<typeof g
 </script>
 
 <style>
+  /* TEMPORARY CONSTRUCTION BANNER STYLES: BEGIN */
+  .construction-banner {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.75em;
+    margin-bottom: 2em;
+    color: #000;
+    text-align: left;
+  }
+
+  .construction-banner strong {
+    background-color: #ffff00;
+    padding: 0.15em 0.4em;
+  }
+  /* TEMPORARY CONSTRUCTION BANNER STYLES: END */
+
   section {
     margin-top: 3em;
   }
